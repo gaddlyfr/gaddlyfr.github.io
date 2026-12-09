@@ -366,12 +366,13 @@
           <ul>
             <li data-i18n="nova1">Aplikacje i pliki w ułamku sekundy, z literówkami</li>
             <li data-i18n="nova2">Kalkulator i przelicznik walut po kursie NBP</li>
-            <li data-i18n="nova3">10 motywów, przypięte wyniki, własny skrót</li>
+            <li data-i18n="nova3">Historia schowka, emoji, jednostki i przypomnienia</li>
             <li data-i18n="nova4">Zablokuj, uśpij, wyłącz, Wi-Fi, kosz — bez klikania</li>
           </ul>
-          <div class="meta" data-meta><span><svg><use href="#i-tag"/></svg>0.2.0</span><span data-i18n="novaMeta">Windows 10/11 · .NET 9</span></div>
+          <div class="meta" data-meta></div>
           <div class="actions">
-            <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Nova"><svg><use href="#i-gh"/></svg><span data-i18n="source">Kod na GitHubie</span></a>
+            <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Nova/releases/latest"><svg><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span></a>
+            <a class="btn secondary" href="https://github.com/gaddlyfr/Nova"><svg><use href="#i-gh"/></svg>GitHub</a>
             <a class="btn secondary" href="#nova" data-i18n="tryIt">Wypróbuj tutaj</a>
           </div>
         </article>
@@ -397,6 +398,8 @@
             <button type="button" data-try="vsc">vsc</button>
             <button type="button" data-try="(12,5+7.5)*3^2">(12,5+7.5)*3^2</button>
             <button type="button" data-try="100 usd">100 usd</button>
+            <button type="button" data-try="5 km na mile">5 km na mile</button>
+            <button type="button" data-try=":serce">:serce</button>
             <button type="button" data-try="yt lofi">yt lofi</button>
             <button type="button" data-try="uśpij">uśpij</button>
           </div>
@@ -441,16 +444,13 @@
       </div>
 
       <div data-panel="win" hidden>
-        <p class="section-lead" style="margin:0 0 22px" data-i18n="winLead">Gotowy plik .exe pojawi się z pierwszym wydaniem Novy. Do tego czasu można ją zbudować z kodu.</p>
+        <p class="section-lead" style="margin:0 0 22px" data-i18n="winLead">Windows 10 i 11. Nova nie wymaga instalacji — to jeden plik Nova.exe. Nie jest podpisana certyfikatem, więc SmartScreen zapyta raz o potwierdzenie.</p>
         <div class="steps">
-          <div class="step"><h4 data-i18n="w1Title">Zainstaluj .NET 9 SDK</h4><p data-i18n-html="w1">Ze strony <a href="https://dotnet.microsoft.com/download/dotnet/9.0">dotnet.microsoft.com</a>.</p></div>
-          <div class="step"><h4 data-i18n="w2Title">Pobierz kod</h4><p data-i18n-html="w2"><code>git clone https://github.com/gaddlyfr/Nova</code> albo „Code → Download ZIP” na GitHubie.</p></div>
-          <div class="step"><h4 data-i18n="w3Title">Zbuduj i uruchom</h4><p data-i18n-html="w3">W folderze projektu wpisz poniższe polecenie, potem uruchom <code>publish\Nova.exe</code>.</p></div>
+          <div class="step"><h4 data-i18n="w1Title">Pobierz i rozpakuj</h4><p data-i18n="w1">Kliknij „Pobierz” przy Novie i rozpakuj plik .zip — w środku jest Nova.exe.</p></div>
+          <div class="step"><h4 data-i18n="w2Title">Uruchom mimo to</h4><p data-i18n-html="w2">Przy pierwszym uruchomieniu kliknij <b>Więcej informacji → Uruchom mimo to</b>.</p></div>
+          <div class="step"><h4 data-i18n="w3Title">Alt+Spacja</h4><p data-i18n-html="w3">Nova działa w tle (ikona w zasobniku). Prawy klik na ikonie → <b>Uruchamiaj z Windows</b>.</p></div>
         </div>
-        <div class="term">
-          <div class="term-bar"><span>PowerShell</span><button type="button" class="btn secondary" data-copy-next><svg><use href="#i-copy"/></svg><span data-i18n="copy">Kopiuj</span></button></div>
-          <pre><span class="p">&gt; </span><span>dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish</span></pre>
-        </div>
+        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="winNote">Masz zainstalowany .NET 9? W <a href="https://github.com/gaddlyfr/Nova/releases/latest">wydaniu</a> jest też mała wersja (<code>-net9.zip</code>, 0,8 MB).</p>
       </div>
     </section>
 
@@ -471,7 +471,7 @@
             <tr><th><img src="img/lumen.png" alt="">Lumen</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nLumen">Tylko sprawdzanie aktualizacji</td></tr>
             <tr><th><img src="img/period.png" alt="">Period</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nPeriod">Hasło tylko w Pęku kluczy</td></tr>
             <tr><th><img src="img/flurry.png" alt="">Flurry</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nFlurry">Pogoda dla wpisanego miasta</td></tr>
-            <tr><th><img src="img/nova.png" alt="">Nova</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td class="note" data-i18n="nNova">Pliki szuka lokalnie, w indeksie Windows</td></tr>
+            <tr><th><img src="img/nova.png" alt="">Nova</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td class="note" data-i18n="nNova">Pliki lokalnie; historia schowka tylko w pamięci</td></tr>
           </tbody>
         </table>
       </div>
@@ -493,6 +493,7 @@
         <details><summary data-i18n="q3">Na jakich Macach działają?</summary><p data-i18n="a3">macOS 14 Sonoma lub nowszy, Apple Silicon i Intel (jedna, uniwersalna aplikacja).</p></details>
         <details><summary data-i18n="q4">Jak zaktualizować aplikację?</summary><p data-i18n="a4">Lumen, Period i Flurry same sprawdzają, czy na GitHubie jest nowa wersja. Sift działa offline — nową wersję pobierzesz z tej strony.</p></details>
         <details><summary data-i18n="q5">Czy Period jest oficjalną aplikacją Librusa?</summary><p data-i18n="a5">Nie, Period nie jest powiązany z Librusem. Loguje się tak jak przeglądarka, a hasło trzyma wyłącznie w Pęku kluczy macOS.</p></details>
+        <details><summary data-i18n="q7">Czy Nova zapisuje mój schowek?</summary><p data-i18n="a7">Nie. Historia schowka jest tylko w pamięci i znika po zamknięciu Novy. Treści oznaczone przez menedżery haseł są pomijane, a całą funkcję można wyłączyć w ustawieniach.</p></details>
         <details><summary data-i18n="q6">Znalazłem błąd albo mam pomysł — gdzie pisać?</summary><p data-i18n="a6">W zakładce Issues repozytorium danej aplikacji na GitHubie.</p></details>
       </div>
     </section>
@@ -532,7 +533,7 @@
       flurry3: 'Autumn leaves and sunny light glints', flurry4: 'Forecast: “Expect snow in ~2 h”',
       novaTag: 'Launcher on Alt+Space',
       nova1: 'Apps and files in a split second, typos welcome', nova2: 'Calculator and currency converter (NBP rates)',
-      nova3: '10 themes, pinned results, your own shortcut', nova4: 'Lock, sleep, shut down, Wi-Fi, Recycle Bin — no clicking',
+      nova3: 'Clipboard history, emoji, units and reminders', nova4: 'Lock, sleep, shut down, Wi-Fi, Recycle Bin — no clicking',
       novaMeta: 'Windows 10/11 · .NET 9', source: 'Source on GitHub', tryIt: 'Try it here',
       download: 'Download',
       moreKicker: 'More', moreTitle: 'Everything is on GitHub', moreText: 'Every app is open source (MIT). Report a bug or an idea in the Issues tab of its repository.', allRepos: 'All repositories',
@@ -545,15 +546,16 @@
       step2Title: 'Move to Applications', step2: 'Drag the app (.app) into your Applications folder.',
       step3Title: 'Open Anyway', step3: 'Open the app once, then in <b>System Settings → Privacy &amp; Security</b> click <b>“Open Anyway”</b>.',
       termLabel: 'Or with one Terminal command:', copy: 'Copy',
-      winLead: 'A ready-to-run .exe comes with Nova’s first release. Until then you can build it from source.',
-      w1Title: 'Install the .NET 9 SDK', w1: 'From <a href="https://dotnet.microsoft.com/download/dotnet/9.0">dotnet.microsoft.com</a>.',
-      w2Title: 'Get the code', w2: '<code>git clone https://github.com/gaddlyfr/Nova</code> or “Code → Download ZIP” on GitHub.',
-      w3Title: 'Build & run', w3: 'Run the command below in the project folder, then start <code>publish\\Nova.exe</code>.',
+      winLead: 'Windows 10 and 11. No installer — it’s a single Nova.exe. It isn’t code-signed, so SmartScreen asks for confirmation once.',
+      w1Title: 'Download & unzip', w1: 'Click “Download” on Nova and unzip the file — Nova.exe is inside.',
+      w2Title: 'Run anyway', w2: 'The first time, click <b>More info → Run anyway</b>.',
+      w3Title: 'Alt+Space', w3: 'Nova runs in the background (tray icon). Right-click the icon → <b>Start with Windows</b>.',
+      winNote: 'Already have .NET 9? The <a href="https://github.com/gaddlyfr/Nova/releases/latest">release</a> also has a small build (<code>-net9.zip</code>, 0.8 MB).',
       privacyKicker: 'Privacy', privacyTitle: 'You know exactly what they connect to',
       privacyLead: 'No accounts, ads or telemetry. Each app only connects to what it really needs — nothing else.',
       thUpd: 'updates', thNote: 'Notes',
       nSift: 'Works fully offline', nLumen: 'Update checks only', nPeriod: 'Password only in the Keychain',
-      nFlurry: 'Weather for the city you enter', nNova: 'Files are searched locally, in the Windows index',
+      nFlurry: 'Weather for the city you enter', nNova: 'Files searched locally; clipboard history only in memory',
       p1t: 'No accounts', p1: 'Nothing to sign up for (except Librus in Period).',
       p2t: 'No telemetry', p2: 'No analytics, tracking or background reports.',
       p3t: 'Open source', p3: 'Every line is on GitHub for you to check.',
@@ -563,6 +565,7 @@
       q3: 'Which Macs are supported?', a3: 'macOS 14 Sonoma or later, Apple Silicon and Intel (one universal app).',
       q4: 'How do I update?', a4: 'Lumen, Period and Flurry check GitHub for new versions themselves. Sift works offline — grab the new version from this page.',
       q5: 'Is Period an official Librus app?', a5: 'No, Period is not affiliated with Librus. It signs in like a browser does and keeps your password only in the macOS Keychain.',
+      q7: 'Does Nova store my clipboard?', a7: 'No. Clipboard history lives only in memory and is gone when Nova closes. Content marked private by password managers is skipped, and the feature can be turned off in settings.',
       q6: 'Found a bug or have an idea?', a6: 'Open an issue in the app’s GitHub repository.',
       footerData: 'Flurry weather data: Open-Meteo.com (CC BY 4.0). Nova exchange rates: NBP. Period is not affiliated with Librus.'
     };
@@ -598,7 +601,8 @@
       Sift:   { v: '1.2.0', date: '2026-12-09', mb: 3.3 },
       Lumen:  { v: '1.2.0', date: '2026-12-09', mb: 2.1 },
       Period: { v: '1.3.0', date: '2026-12-09', mb: 2.3 },
-      Flurry: { v: '1.3.0', date: '2026-12-09', mb: 2.0 }
+      Flurry: { v: '1.3.0', date: '2026-12-09', mb: 2.0 },
+      Nova:   { v: '1.0.0', date: '2026-12-09', mb: 65.3 }
     };
     function fmtDate(iso) {
       try { return new Date(iso).toLocaleDateString(lang === 'en' ? 'en-GB' : 'pl-PL', { day: 'numeric', month: 'short', year: 'numeric' }); }
@@ -625,7 +629,8 @@
             const res = await fetch(`https://api.github.com/repos/gaddlyfr/${name}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } });
             if (!res.ok) return;
             const j = await res.json();
-            const zip = (j.assets || []).find(a => a.name.endsWith('.zip'));
+            const zips = (j.assets || []).filter(a => a.name.endsWith('.zip'));
+            const zip = zips.find(a => !a.name.includes('-net9')) || zips[0]; // Nova: the build that needs nothing installed
             cache[name] = { v: j.tag_name.replace(/^v/, ''), date: j.published_at, mb: zip ? zip.size / 1048576 : releases[name].mb, url: zip ? zip.browser_download_url : null };
           } catch (e) {}
         }));
@@ -678,6 +683,16 @@
     };
     const sites = { g: 'Google', yt: 'YouTube', gh: 'GitHub', w: 'Wikipedia', tl: 'Tłumacz', mapa: 'Mapy' };
     const rates = { usd: 4.0, eur: 4.25, gbp: 5.05, chf: 4.55, jpy: 0.026, czk: 0.17, nok: 0.36, sek: 0.38 }; // przybliżone, demo
+    const units = {
+      km: ['len', 1000, 'km'], m: ['len', 1, 'm'], cm: ['len', .01, 'cm'], mile: ['len', 1609.344, 'mi'], mi: ['len', 1609.344, 'mi'], mil: ['len', 1609.344, 'mi'], miles: ['len', 1609.344, 'mi'], ft: ['len', .3048, 'ft'], in: ['len', .0254, 'in'],
+      kg: ['mass', 1, 'kg'], g: ['mass', .001, 'g'], lb: ['mass', .45359237, 'lb'], lbs: ['mass', .45359237, 'lb'],
+      gb: ['data', 1073741824, 'GB'], mb: ['data', 1048576, 'MB'], tb: ['data', 1099511627776, 'TB'],
+      c: ['temp', 'C', '°C'], f: ['temp', 'F', '°F'], k: ['temp', 'K', 'K'], 'km/h': ['speed', 1 / 3.6, 'km/h']
+    };
+    const fromTemp = (v, u) => u === 'F' ? (v - 32) * 5 / 9 : u === 'K' ? v - 273.15 : v;
+    const toTemp = (c, u) => u === 'F' ? c * 9 / 5 + 32 : u === 'K' ? c + 273.15 : c;
+    const emoji = [['❤️', 'serce heart love'], ['💜', 'fioletowe serce purple heart'], ['💛', 'zolte serce yellow heart'], ['💔', 'zlamane serce broken heart'],
+      ['👍', 'kciuk ok like'], ['👌', 'ok dobrze'], ['🔥', 'ogien fire'], ['😂', 'smiech lol'], ['🎉', 'gratulacje impreza party'], ['→', 'strzalka arrow']];
     const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ł/g, 'l');
     function fuzzy(name, q) {
       const n = fold(name), qq = fold(q).replace(/\s+/g, '');
@@ -713,6 +728,19 @@
         if (m && rates[m[2].toLowerCase()]) {
           const v = parseFloat(m[1].replace(',', '.')) * rates[m[2].toLowerCase()];
           out.push(['💱', `<span class="big">≈ ${num(Math.round(v * 100) / 100)} PLN</span>`, lang === 'en' ? 'NBP rate (demo)' : 'kurs NBP (demo)']);
+        }
+        const u = q.match(/^(-?\d+(?:[.,]\d+)?)\s*([a-z°]+)\s+(?:na|to|w|in)\s+([a-z°]+)$/i);
+        if (u) {
+          const v = parseFloat(u[1].replace(',', '.')), f = units[u[2].toLowerCase()], to = units[u[3].toLowerCase()];
+          if (f && to && f[0] === to[0]) {
+            const r = f[0] === 'temp' ? toTemp(fromTemp(v, f[1]), to[1]) : v * f[1] / to[1];
+            out.push(['📏', `<span class="big">${num(v)} ${f[2]} = ${num(Math.round(r * 10000) / 10000)} ${to[2]}</span>`, lang === 'en' ? 'Units' : 'Jednostki']);
+          }
+        }
+        if (q.startsWith(':') && q.length > 1) {
+          const k = fold(q.slice(1));
+          emoji.filter(e => e[1].split(' ').some(w => w.startsWith(k))).slice(0, 5)
+            .forEach(e => out.push([e[0], e[1].split(' ')[0], lang === 'en' ? 'Enter pastes' : 'Enter wkleja']));
         }
         const s = q.match(/^(\S+)\s+(.+)$/);
         if (s && sites[s[1].toLowerCase()]) out.push(['🔎', `${sites[s[1].toLowerCase()]}: „${s[2].replace(/</g, '&lt;')}”`, lang === 'en' ? 'Search' : 'Szukaj']);

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplikacje na Maca · gaddlyfr</title>
-  <meta name="description" content="Sift, Lumen, Period i Flurry — darmowe aplikacje na macOS.">
+  <meta name="description" content="Sift, Lumen, Period i Flurry — darmowe aplikacje na macOS. Nova — launcher na Windowsa.">
   <link rel="icon" href="img/lumen.png">
   <style>
     :root {
@@ -215,6 +215,28 @@
       </div>
     </section>
 
+    <section id="windows">
+      <h2 data-i18n="winTitle">Na Windowsa</h2>
+      <p class="section-lead" data-i18n="winLead">Windows 10 i 11. Gotowy plik .exe pojawi się z pierwszym wydaniem — na razie można zbudować z kodu (.NET 9).</p>
+      <div class="grid">
+        <article class="card">
+          <div class="card-head">
+            <img src="img/nova.png" alt="Ikona Nova">
+            <div><h3>Nova</h3><p class="tagline" data-i18n="novaTag">Launcher pod Alt+Spacja</p></div>
+          </div>
+          <ul>
+            <li data-i18n="nova1">Aplikacje i pliki w ułamku sekundy, z literówkami</li>
+            <li data-i18n="nova2">Kalkulator i przelicznik walut po kursie NBP</li>
+            <li data-i18n="nova3">Wyszukiwanie w Google, YouTube, GitHubie jednym słowem</li>
+            <li data-i18n="nova4">Zablokuj, uśpij, wyłącz, Wi-Fi, kosz — bez klikania</li>
+          </ul>
+          <div class="actions">
+            <a class="btn primary" href="https://github.com/gaddlyfr/Nova" data-i18n="source">Kod na GitHubie</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="install">
       <h2 data-i18n="installTitle">Instalacja</h2>
       <p class="section-lead" data-i18n="installLead">Aplikacje nie są notaryzowane przez Apple, więc przy pierwszym uruchomieniu macOS poprosi o potwierdzenie. To jednorazowe.</p>
@@ -234,6 +256,7 @@
         <div class="fact"><b>Lumen</b><span data-i18n="privGlow">Łączy się tylko z GitHubem, żeby sprawdzić aktualizacje.</span></div>
         <div class="fact"><b>Period</b><span data-i18n="privClass">Librus (plan) i GitHub (aktualizacje). Hasło tylko w Pęku kluczy.</span></div>
         <div class="fact"><b>Flurry</b><span data-i18n="privSky">Open-Meteo (pogoda dla wpisanego miasta) i GitHub (aktualizacje).</span></div>
+        <div class="fact"><b>Nova</b><span data-i18n="privNova">Tylko NBP (kursy walut). Pliki szuka lokalnie, w indeksie Windows.</span></div>
       </div>
     </section>
   </main>
@@ -264,6 +287,13 @@
       sky1: 'Snow outside — snow on your screen', sky2: 'Rain, thunderstorms, fog; wind tilts the precipitation',
       sky3: 'Autumn leaves and sunny light glints', sky4: 'Forecast: “Expect snow in ~2 h”',
       download: 'Download',
+      winTitle: 'For Windows',
+      winLead: 'Windows 10 and 11. A ready-to-run .exe comes with the first release — for now you can build it from source (.NET 9).',
+      novaTag: 'Launcher on Alt+Space',
+      nova1: 'Apps and files in a split second, typos welcome', nova2: 'Calculator and currency converter (NBP rates)',
+      nova3: 'Search Google, YouTube, GitHub with one word', nova4: 'Lock, sleep, shut down, Wi-Fi, Recycle Bin — no clicking',
+      source: 'Source on GitHub',
+      privNova: 'Only NBP (exchange rates). Files are searched locally, in the Windows index.',
       installTitle: 'Installation',
       installLead: 'The apps aren’t notarized by Apple, so macOS asks for confirmation the first time you open them. You only do this once.',
       step1Title: 'Download & unzip', step1: 'Click “Download”, get the .zip file from the latest release and double-click it.',

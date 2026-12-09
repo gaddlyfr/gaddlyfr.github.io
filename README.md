@@ -1,6 +1,6 @@
 # gaddlyfr.github.io
 
-Strona z aplikacjami na macOS: **MacSweep**, **MacGlow**, **MacClass** i **MacSky**.
+Strona z aplikacjami na macOS: **Sift**, **Lumen**, **Period** i **Flurry**.
 
 → https://gaddlyfr.github.io
 

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplikacje na Maca i Windowsa · gaddlyfr</title>
-  <meta name="description" content="Sift, Lumen, Period i Flurry — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Bez reklam i telemetrii, otwarty kod.">
+  <meta name="description" content="Sift, Lumen, Period, Flurry i Orbit — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Bez reklam i telemetrii, otwarty kod.">
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="gaddlyfr — aplikacje na Maca i Windowsa">
-  <meta property="og:description" content="Sift, Lumen, Period, Flurry i Nova. Darmowe, bez reklam i telemetrii, otwarty kod.">
+  <meta property="og:description" content="Sift, Lumen, Period, Flurry, Orbit i Nova. Darmowe, bez reklam i telemetrii, otwarty kod.">
   <meta property="og:image" content="https://gaddlyfr.github.io/img/hero.jpg">
   <link rel="icon" href="img/lumen.png">
   <style>
@@ -90,7 +90,8 @@
     .orbit img:nth-child(2) { left: 2%; top: 30%; animation-delay: -1.4s; }
     .orbit img:nth-child(3) { right: 0; top: 24%; animation-delay: -2.8s; }
     .orbit img:nth-child(4) { left: 18%; bottom: 0; animation-delay: -4.2s; }
-    .orbit img:nth-child(5) { right: 14%; bottom: 4%; animation-delay: -5.6s; }
+    .orbit img:nth-child(5) { left: 40%; top: 44%; width: 92px; height: 92px; animation-delay: -3.5s; }
+    .orbit img:nth-child(6) { right: 14%; bottom: 4%; animation-delay: -5.6s; }
     @keyframes float { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(2deg); } }
 
     .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: var(--radius); background: rgba(12,11,16,.7); backdrop-filter: blur(10px); margin-top: 64px; }
@@ -250,18 +251,18 @@
         <div>
           <span class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Darmowe · otwarty kod · licencja MIT</span></span>
           <h1 data-i18n-html="heroTitle">Aplikacje na <span class="grad">Maca</span> i&nbsp;<span class="grad">Windowsa</span></h1>
-          <p class="lead" data-i18n="heroLead">Sprzątanie dysku, żywa tapeta, plan lekcji z Librusa, pogoda na ekranie i launcher pod Alt+Spacja. Natywne, lekkie, bez reklam i bez telemetrii.</p>
+          <p class="lead" data-i18n="heroLead">Sprzątanie dysku, żywa tapeta, plan lekcji z Librusa, pogoda na ekranie, launcher pod Alt+Spacja i hub, który wszystko aktualizuje. Natywne, lekkie, bez reklam i bez telemetrii.</p>
           <div class="cta">
             <a class="btn primary" href="#apps"><svg><use href="#i-dl"/></svg><span data-i18n="ctaApps">Wybierz aplikację</span></a>
             <a class="btn secondary" href="https://github.com/gaddlyfr"><svg><use href="#i-gh"/></svg>GitHub</a>
           </div>
         </div>
         <div class="orbit" aria-hidden="true">
-          <img src="img/lumen.png" alt=""><img src="img/sift.png" alt=""><img src="img/period.png" alt=""><img src="img/flurry.png" alt=""><img src="img/nova.png" alt="">
+          <img src="img/lumen.png" alt=""><img src="img/sift.png" alt=""><img src="img/period.png" alt=""><img src="img/flurry.png" alt=""><img src="img/orbit.png" alt=""><img src="img/nova.png" alt="">
         </div>
       </div>
       <div class="stats">
-        <div class="stat"><b>5</b><span data-i18n="statApps">aplikacji</span></div>
+        <div class="stat"><b>6</b><span data-i18n="statApps">aplikacji</span></div>
         <div class="stat"><b>0</b><span data-i18n="statAds">reklam i kont</span></div>
         <div class="stat"><b>0</b><span data-i18n="statTele">telemetrii</span></div>
         <div class="stat"><b>PL · EN</b><span data-i18n="statLang">w każdej aplikacji</span></div>
@@ -276,7 +277,7 @@
         <div>
           <p class="kicker" data-i18n="appsKicker">Aplikacje</p>
           <h2 data-i18n="appsTitle">Każda robi jedną rzecz — dobrze</h2>
-          <p class="section-lead" data-i18n="appsLead">„Pobierz” zawsze daje najnowszą wersję prosto z GitHuba.</p>
+          <p class="section-lead" data-i18n="appsLead">„Pobierz” zawsze daje najnowszą wersję prosto z GitHuba. Potem aplikacje aktualizują się same.</p>
         </div>
         <div class="filter" role="group" aria-label="Filtr">
           <button type="button" data-filter="all" aria-pressed="true" data-i18n="fAll">Wszystkie</button>
@@ -292,9 +293,9 @@
             <div><h3>Sift <span class="chip os">macOS</span></h3><p class="tagline" data-i18n="siftTag">Optymalizator jednym kliknięciem</p></div>
           </div>
           <ul>
-            <li data-i18n="sift1">Smart Scan: cache, logi, Xcode, przeglądarki, Kosz</li>
-            <li data-i18n="sift2">Deinstalator z pozostałościami w ~/Library</li>
-            <li data-i18n="sift3">Duże pliki, elementy startowe, konserwacja</li>
+            <li data-i18n="sift1">Smart Scan: cache, logi, Xcode, Android i Docker, Kosz</li>
+            <li data-i18n="sift2">Mapa dysku, duplikaty i stare node_modules/venv</li>
+            <li data-i18n="sift3">Procesy, prywatność, deinstalator i pasek menu</li>
             <li data-i18n="sift4">Wszystko najpierw do Kosza, zawsze z podsumowaniem</li>
           </ul>
           <div class="meta" data-meta></div>
@@ -310,9 +311,9 @@
             <div><h3>Lumen <span class="chip os">macOS</span></h3><p class="tagline" data-i18n="lumenTag">Żywa tapeta i wygaszacz ekranu</p></div>
           </div>
           <ul>
-            <li data-i18n="lumen1">Mgławica, Zorza, Fale — liczone na GPU</li>
-            <li data-i18n="lumen2">Kryształy, Kryształowa jaskinia, Konstelacja</li>
-            <li data-i18n="lumen3">6 palet kolorów, regulowana prędkość i gęstość</li>
+            <li data-i18n="lumen1">13 stylów: od zorzy po czarną dziurę i synthwave</li>
+            <li data-i18n="lumen2">Własne wideo lub GIF jako tapeta</li>
+            <li data-i18n="lumen3">Własne kolory i edytor shaderów z galerią</li>
             <li data-i18n="lumen4">Wygaszacz ekranu instalowany jednym przyciskiem</li>
           </ul>
           <div class="meta" data-meta></div>
@@ -330,7 +331,7 @@
           <ul>
             <li data-i18n="period1">Odliczanie do dzwonka w pasku menu</li>
             <li data-i18n="period2">Zastępstwa, odwołane lekcje i zmiany sal</li>
-            <li data-i18n="period3">Odliczanie do weekendu, ferii i wakacji</li>
+            <li data-i18n="period3">Sprawdziany, wiadomości i notatki do lekcji</li>
             <li data-i18n="period4">Hasło tylko w Pęku kluczy macOS</li>
           </ul>
           <div class="meta" data-meta></div>
@@ -358,6 +359,24 @@
           </div>
         </article>
 
+        <article class="card reveal" data-os="mac" data-repo="Orbit">
+          <div class="card-head">
+            <img src="img/orbit.png" alt="Ikona Orbit">
+            <div><h3>Orbit <span class="chip os">macOS</span></h3><p class="tagline" data-i18n="orbitTag">Wszystkie aplikacje w jednym miejscu</p></div>
+          </div>
+          <ul>
+            <li data-i18n="orbit1">Sift, Lumen, Period i Flurry w pasku menu</li>
+            <li data-i18n="orbit2">Instaluje brakujące jednym kliknięciem</li>
+            <li data-i18n="orbit3">Aktualizuje wszystko samo, w tle</li>
+            <li data-i18n="orbit4">Sprawdza podpis i wersję każdej paczki</li>
+          </ul>
+          <div class="meta" data-meta></div>
+          <div class="actions">
+            <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Orbit/releases/latest"><svg><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span></a>
+            <a class="btn secondary" href="https://github.com/gaddlyfr/Orbit"><svg><use href="#i-gh"/></svg>GitHub</a>
+          </div>
+        </article>
+
         <article class="card reveal" data-os="win" data-repo="Nova">
           <div class="card-head">
             <img src="img/nova.png" alt="Ikona Nova">
@@ -377,7 +396,7 @@
           </div>
         </article>
 
-        <article class="card reveal" data-os="all" style="justify-content:center;align-items:flex-start;background:linear-gradient(160deg,#141022,#0c0b10)">
+        <article class="card reveal" data-os="all" style="grid-column:1/-1;justify-content:center;align-items:flex-start;background:linear-gradient(160deg,#141022,#0c0b10)">
           <p class="kicker" style="margin:0 0 6px" data-i18n="moreKicker">Więcej</p>
           <h3 style="margin-bottom:10px" data-i18n="moreTitle">Wszystko jest na GitHubie</h3>
           <p class="tagline" style="margin:0 0 22px" data-i18n="moreText">Kod każdej aplikacji jest otwarty (MIT). Zgłoś błąd albo pomysł w zakładce Issues danego repozytorium.</p>
@@ -436,11 +455,12 @@
         <div class="term">
           <div class="term-bar">
             <span data-i18n="termLabel">Albo jednym poleceniem w Terminalu:</span>
-            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option></select>
+            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option><option>Orbit</option></select>
             <button type="button" class="btn secondary" id="copyCmd"><svg><use href="#i-copy"/></svg><span data-i18n="copy">Kopiuj</span></button>
           </div>
           <pre><span class="p">$ </span><span id="cmd">xattr -dr com.apple.quarantine /Applications/Lumen.app</span></pre>
         </div>
+        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="brewNote">Masz Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — w miejsce <code>orbit</code> wpisz <code>sift</code>, <code>lumen</code>, <code>period</code> albo <code>flurry</code>.</p>
       </div>
 
       <div data-panel="win" hidden>
@@ -467,10 +487,11 @@
         <table class="matrix">
           <thead><tr><th></th><th>GitHub<br><span data-i18n="thUpd">aktualizacje</span></th><th>Librus</th><th>Open-Meteo</th><th>NBP</th><th style="text-align:left" data-i18n="thNote">Uwagi</th></tr></thead>
           <tbody>
-            <tr><th><img src="img/sift.png" alt="">Sift</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nSift">Działa w pełni offline</td></tr>
-            <tr><th><img src="img/lumen.png" alt="">Lumen</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nLumen">Tylko sprawdzanie aktualizacji</td></tr>
+            <tr><th><img src="img/sift.png" alt="">Sift</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nSift">Pliki nigdy nie opuszczają Maca</td></tr>
+            <tr><th><img src="img/lumen.png" alt="">Lumen</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nLumen">Aktualizacje i galeria stylów</td></tr>
             <tr><th><img src="img/period.png" alt="">Period</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nPeriod">Hasło tylko w Pęku kluczy</td></tr>
             <tr><th><img src="img/flurry.png" alt="">Flurry</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nFlurry">Pogoda dla wpisanego miasta</td></tr>
+            <tr><th><img src="img/orbit.png" alt="">Orbit</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nOrbit">Tylko wersje i paczki aplikacji</td></tr>
             <tr><th><img src="img/nova.png" alt="">Nova</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td class="note" data-i18n="nNova">Pliki lokalnie; historia schowka tylko w pamięci</td></tr>
           </tbody>
         </table>
@@ -491,7 +512,7 @@
         <details><summary data-i18n="q1">Czy to naprawdę za darmo?</summary><p data-i18n="a1">Tak. Bez reklam, wersji „Pro” i subskrypcji. Kod jest na licencji MIT.</p></details>
         <details><summary data-i18n="q2">Dlaczego macOS ostrzega przy pierwszym uruchomieniu?</summary><p data-i18n="a2">Aplikacje nie przechodzą płatnej notaryzacji Apple. Wystarczy raz kliknąć „Otwórz mimo to” albo użyć polecenia z sekcji Instalacja.</p></details>
         <details><summary data-i18n="q3">Na jakich Macach działają?</summary><p data-i18n="a3">macOS 14 Sonoma lub nowszy, Apple Silicon i Intel (jedna, uniwersalna aplikacja).</p></details>
-        <details><summary data-i18n="q4">Jak zaktualizować aplikację?</summary><p data-i18n="a4">Lumen, Period i Flurry same sprawdzają, czy na GitHubie jest nowa wersja. Sift działa offline — nową wersję pobierzesz z tej strony.</p></details>
+        <details><summary data-i18n="q4">Jak zaktualizować aplikację?</summary><p data-i18n="a4">Nie musisz nic robić — każda aplikacja sama pobiera nową wersję w tle i uruchamia się ponownie na sekundę (można to wyłączyć w ustawieniach). Orbit pokazuje wszystkie aplikacje naraz i aktualizuje też te, które nie są uruchomione.</p></details>
         <details><summary data-i18n="q5">Czy Period jest oficjalną aplikacją Librusa?</summary><p data-i18n="a5">Nie, Period nie jest powiązany z Librusem. Loguje się tak jak przeglądarka, a hasło trzyma wyłącznie w Pęku kluczy macOS.</p></details>
         <details><summary data-i18n="q7">Czy Nova zapisuje mój schowek?</summary><p data-i18n="a7">Nie. Historia schowka jest tylko w pamięci i znika po zamknięciu Novy. Treści oznaczone przez menedżery haseł są pomijane, a całą funkcję można wyłączyć w ustawieniach.</p></details>
         <details><summary data-i18n="q6">Znalazłem błąd albo mam pomysł — gdzie pisać?</summary><p data-i18n="a6">W zakładce Issues repozytorium danej aplikacji na GitHubie.</p></details>
@@ -515,22 +536,25 @@
       navApps: 'Apps', navNova: 'Nova', navInstall: 'Install', navPrivacy: 'Privacy', navFaq: 'FAQ',
       eyebrow: 'Free · open source · MIT license',
       heroTitle: 'Apps for <span class="grad">Mac</span> and&nbsp;<span class="grad">Windows</span>',
-      heroLead: 'Disk cleanup, a live wallpaper, your Librus timetable, the weather on your screen and a launcher on Alt+Space. Native, lightweight, no ads, no telemetry.',
+      heroLead: 'Disk cleanup, a live wallpaper, your Librus timetable, the weather on your screen, a launcher on Alt+Space and a hub that keeps them all updated. Native, lightweight, no ads, no telemetry.',
       ctaApps: 'Pick an app', statApps: 'apps', statAds: 'ads or accounts', statTele: 'telemetry', statLang: 'in every app',
-      appsKicker: 'Apps', appsTitle: 'Each does one thing — well', appsLead: '“Download” always gets the latest version straight from GitHub.',
+      appsKicker: 'Apps', appsTitle: 'Each does one thing — well', appsLead: '“Download” always gets the latest version straight from GitHub. After that, the apps update themselves.',
       fAll: 'All',
       siftTag: 'One-click optimizer',
-      sift1: 'Smart Scan: caches, logs, Xcode, browsers, Trash', sift2: 'Uninstaller that finds leftovers in ~/Library',
-      sift3: 'Large files, login items, maintenance', sift4: 'Everything goes to the Trash first, always with a summary',
+      sift1: 'Smart Scan: caches, logs, Xcode, Android & Docker, Trash', sift2: 'Disk map, duplicates and old node_modules/venv',
+      sift3: 'Processes, privacy, uninstaller and a menu bar icon', sift4: 'Everything goes to the Trash first, always with a summary',
       lumenTag: 'Live wallpaper & screen saver',
-      lumen1: 'Nebula, Aurora, Waves — rendered on the GPU', lumen2: 'Crystals, Crystal Cave, Constellation',
-      lumen3: '6 color palettes, adjustable speed and density', lumen4: 'Screen saver installed with one click',
+      lumen1: '13 styles: from aurora to a black hole and synthwave', lumen2: 'Your own video or GIF as the wallpaper',
+      lumen3: 'Custom colors and a shader editor with a gallery', lumen4: 'Screen saver installed with one click',
       periodTag: 'Librus timetable & substitutions',
       period1: 'Countdown to the bell in the menu bar', period2: 'Substitutions, canceled lessons and room changes',
-      period3: 'Countdown to the weekend, winter break and summer', period4: 'Password stored only in the macOS Keychain',
+      period3: 'Tests, messages and notes for your lessons', period4: 'Password stored only in the macOS Keychain',
       flurryTag: 'Your city’s weather on your screen',
       flurry1: 'Snow outside — snow on your screen', flurry2: 'Rain, thunderstorms, fog; wind tilts the precipitation',
       flurry3: 'Autumn leaves and sunny light glints', flurry4: 'Forecast: “Expect snow in ~2 h”',
+      orbitTag: 'All the apps in one place',
+      orbit1: 'Sift, Lumen, Period and Flurry in the menu bar', orbit2: 'Installs the missing ones in one click',
+      orbit3: 'Updates everything by itself, in the background', orbit4: 'Verifies the signature and version of every package',
       novaTag: 'Launcher on Alt+Space',
       nova1: 'Apps and files in a split second, typos welcome', nova2: 'Calculator and currency converter (NBP rates)',
       nova3: 'Clipboard history, emoji, units and reminders', nova4: 'Lock, sleep, shut down, Wi-Fi, Recycle Bin — no clicking',
@@ -546,6 +570,7 @@
       step2Title: 'Move to Applications', step2: 'Drag the app (.app) into your Applications folder.',
       step3Title: 'Open Anyway', step3: 'Open the app once, then in <b>System Settings → Privacy &amp; Security</b> click <b>“Open Anyway”</b>.',
       termLabel: 'Or with one Terminal command:', copy: 'Copy',
+      brewNote: 'Have Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — replace <code>orbit</code> with <code>sift</code>, <code>lumen</code>, <code>period</code> or <code>flurry</code>.',
       winLead: 'Windows 10 and 11. No installer — it’s a single Nova.exe. It isn’t code-signed, so SmartScreen asks for confirmation once.',
       w1Title: 'Download & unzip', w1: 'Click “Download” on Nova and unzip the file — Nova.exe is inside.',
       w2Title: 'Run anyway', w2: 'The first time, click <b>More info → Run anyway</b>.',
@@ -554,7 +579,7 @@
       privacyKicker: 'Privacy', privacyTitle: 'You know exactly what they connect to',
       privacyLead: 'No accounts, ads or telemetry. Each app only connects to what it really needs — nothing else.',
       thUpd: 'updates', thNote: 'Notes',
-      nSift: 'Works fully offline', nLumen: 'Update checks only', nPeriod: 'Password only in the Keychain',
+      nSift: 'Your files never leave your Mac', nLumen: 'Updates and the style gallery', nOrbit: 'App versions and packages only', nPeriod: 'Password only in the Keychain',
       nFlurry: 'Weather for the city you enter', nNova: 'Files searched locally; clipboard history only in memory',
       p1t: 'No accounts', p1: 'Nothing to sign up for (except Librus in Period).',
       p2t: 'No telemetry', p2: 'No analytics, tracking or background reports.',
@@ -563,7 +588,7 @@
       q1: 'Is it really free?', a1: 'Yes. No ads, no “Pro” version, no subscriptions. The code is MIT-licensed.',
       q2: 'Why does macOS warn me the first time?', a2: 'The apps don’t go through Apple’s paid notarization. Click “Open Anyway” once, or use the command from the Install section.',
       q3: 'Which Macs are supported?', a3: 'macOS 14 Sonoma or later, Apple Silicon and Intel (one universal app).',
-      q4: 'How do I update?', a4: 'Lumen, Period and Flurry check GitHub for new versions themselves. Sift works offline — grab the new version from this page.',
+      q4: 'How do I update?', a4: 'You don’t have to do anything — every app downloads the new version in the background and restarts for a second (you can turn this off in settings). Orbit shows all the apps at once and also updates the ones that aren’t running.',
       q5: 'Is Period an official Librus app?', a5: 'No, Period is not affiliated with Librus. It signs in like a browser does and keeps your password only in the macOS Keychain.',
       q7: 'Does Nova store my clipboard?', a7: 'No. Clipboard history lives only in memory and is gone when Nova closes. Content marked private by password managers is skipped, and the feature can be turned off in settings.',
       q6: 'Found a bug or have an idea?', a6: 'Open an issue in the app’s GitHub repository.',
@@ -598,10 +623,11 @@
 
     /* ---------- latest releases (GitHub API, with fallback) ---------- */
     const releases = {
-      Sift:   { v: '1.2.0', date: '2026-12-09', mb: 3.3 },
-      Lumen:  { v: '1.2.0', date: '2026-12-09', mb: 2.1 },
-      Period: { v: '1.3.0', date: '2026-12-09', mb: 2.3 },
-      Flurry: { v: '1.3.0', date: '2026-12-09', mb: 2.0 },
+      Sift:   { v: '1.3.1', date: '2026-12-10', mb: 4.5 },
+      Lumen:  { v: '1.3.1', date: '2026-12-10', mb: 2.5 },
+      Period: { v: '1.4.1', date: '2026-12-10', mb: 2.5 },
+      Flurry: { v: '1.4.1', date: '2026-12-10', mb: 1.9 },
+      Orbit:  { v: '1.0.1', date: '2026-12-10', mb: 0.8 },
       Nova:   { v: '1.1.0', date: '2026-12-09', mb: 65.3 }
     };
     function fmtDate(iso) {

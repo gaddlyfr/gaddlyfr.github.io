@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplikacje na Maca i Windowsa · gaddlyfr</title>
-  <meta name="description" content="Sift, Lumen, Period, Flurry i Orbit — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Bez reklam i telemetrii, otwarty kod.">
+  <meta name="description" content="Sift, Lumen, Period, Flurry i Orbit — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Ferry — pliki i schowek między Makiem a Windowsem. Bez reklam i telemetrii, otwarty kod.">
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="gaddlyfr — aplikacje na Maca i Windowsa">
-  <meta property="og:description" content="Sift, Lumen, Period, Flurry, Orbit i Nova. Darmowe, bez reklam i telemetrii, otwarty kod.">
+  <meta property="og:description" content="Sift, Lumen, Period, Flurry, Orbit, Nova i Ferry. Darmowe, bez reklam i telemetrii, otwarty kod.">
   <meta property="og:image" content="https://gaddlyfr.github.io/img/hero.jpg">
   <link rel="icon" href="img/lumen.png">
   <style>
@@ -92,6 +92,7 @@
     .orbit img:nth-child(4) { left: 18%; bottom: 0; animation-delay: -4.2s; }
     .orbit img:nth-child(5) { left: 40%; top: 44%; width: 92px; height: 92px; animation-delay: -3.5s; }
     .orbit img:nth-child(6) { right: 14%; bottom: 4%; animation-delay: -5.6s; }
+    .orbit img:nth-child(7) { left: 4%; top: -2%; width: 84px; height: 84px; animation-delay: -6.3s; }
     @keyframes float { 0%,100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(2deg); } }
 
     .stats { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--border); border-radius: var(--radius); background: rgba(12,11,16,.7); backdrop-filter: blur(10px); margin-top: 64px; }
@@ -251,18 +252,18 @@
         <div>
           <span class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Darmowe · otwarty kod · licencja MIT</span></span>
           <h1 data-i18n-html="heroTitle">Aplikacje na <span class="grad">Maca</span> i&nbsp;<span class="grad">Windowsa</span></h1>
-          <p class="lead" data-i18n="heroLead">Sprzątanie dysku, żywa tapeta, plan lekcji z Librusa, pogoda na ekranie, launcher pod Alt+Spacja i hub, który wszystko aktualizuje. Natywne, lekkie, bez reklam i bez telemetrii.</p>
+          <p class="lead" data-i18n="heroLead">Sprzątanie dysku, żywa tapeta, plan lekcji z Librusa, pogoda na ekranie, launcher pod Alt+Spacja, pliki i schowek między Makiem a Windowsem oraz hub, który wszystko aktualizuje. Natywne, lekkie, bez reklam i bez telemetrii.</p>
           <div class="cta">
             <a class="btn primary" href="#apps"><svg><use href="#i-dl"/></svg><span data-i18n="ctaApps">Wybierz aplikację</span></a>
             <a class="btn secondary" href="https://github.com/gaddlyfr"><svg><use href="#i-gh"/></svg>GitHub</a>
           </div>
         </div>
         <div class="orbit" aria-hidden="true">
-          <img src="img/lumen.png" alt=""><img src="img/sift.png" alt=""><img src="img/period.png" alt=""><img src="img/flurry.png" alt=""><img src="img/orbit.png" alt=""><img src="img/nova.png" alt="">
+          <img src="img/lumen.png" alt=""><img src="img/sift.png" alt=""><img src="img/period.png" alt=""><img src="img/flurry.png" alt=""><img src="img/orbit.png" alt=""><img src="img/nova.png" alt=""><img src="img/ferry.png" alt="">
         </div>
       </div>
       <div class="stats">
-        <div class="stat"><b>6</b><span data-i18n="statApps">aplikacji</span></div>
+        <div class="stat"><b>7</b><span data-i18n="statApps">aplikacji</span></div>
         <div class="stat"><b>0</b><span data-i18n="statAds">reklam i kont</span></div>
         <div class="stat"><b>0</b><span data-i18n="statTele">telemetrii</span></div>
         <div class="stat"><b>PL · EN</b><span data-i18n="statLang">w każdej aplikacji</span></div>
@@ -365,7 +366,7 @@
             <div><h3>Orbit <span class="chip os">macOS</span></h3><p class="tagline" data-i18n="orbitTag">Wszystkie aplikacje w jednym miejscu</p></div>
           </div>
           <ul>
-            <li data-i18n="orbit1">Sift, Lumen, Period i Flurry w pasku menu</li>
+            <li data-i18n="orbit1">Sift, Lumen, Period, Flurry i Ferry w pasku menu</li>
             <li data-i18n="orbit2">Instaluje brakujące jednym kliknięciem</li>
             <li data-i18n="orbit3">Aktualizuje wszystko samo, w tle</li>
             <li data-i18n="orbit4">Sprawdza podpis i wersję każdej paczki</li>
@@ -393,6 +394,25 @@
             <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Nova/releases/latest"><svg><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span></a>
             <a class="btn secondary" href="https://github.com/gaddlyfr/Nova"><svg><use href="#i-gh"/></svg>GitHub</a>
             <a class="btn secondary" href="#nova" data-i18n="tryIt">Wypróbuj tutaj</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-os="all" data-repo="Ferry" style="grid-column:1/-1">
+          <div class="card-head">
+            <img src="img/ferry.png" alt="Ikona Ferry">
+            <div><h3>Ferry <span class="chip os">macOS</span> <span class="chip os">Windows</span></h3><p class="tagline" data-i18n="ferryTag">Pliki i schowek między Makiem a Windowsem</p></div>
+          </div>
+          <ul>
+            <li data-i18n="ferry1">Kopiujesz na jednym komputerze, wklejasz na drugim</li>
+            <li data-i18n="ferry2">Pliki i foldery: przeciągnij albo „Wyślij do” / Usługi Findera</li>
+            <li data-i18n="ferry3">Bezpośrednio w domowej sieci — bez chmury i kabla</li>
+            <li data-i18n="ferry4">Parowanie kodem, szyfrowanie AES-256, suma kontrolna plików</li>
+          </ul>
+          <div class="meta" data-meta></div>
+          <div class="actions">
+            <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Ferry/releases/latest"><svg><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span><span>· macOS</span></a>
+            <a class="btn primary" data-dl-win href="https://github.com/gaddlyfr/Ferry/releases/latest"><svg><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span><span>· Windows</span></a>
+            <a class="btn secondary" href="https://github.com/gaddlyfr/Ferry"><svg><use href="#i-gh"/></svg>GitHub</a>
           </div>
         </article>
 
@@ -455,22 +475,22 @@
         <div class="term">
           <div class="term-bar">
             <span data-i18n="termLabel">Albo jednym poleceniem w Terminalu:</span>
-            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option><option>Orbit</option></select>
+            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option><option>Orbit</option><option>Ferry</option></select>
             <button type="button" class="btn secondary" id="copyCmd"><svg><use href="#i-copy"/></svg><span data-i18n="copy">Kopiuj</span></button>
           </div>
           <pre><span class="p">$ </span><span id="cmd">xattr -dr com.apple.quarantine /Applications/Lumen.app</span></pre>
         </div>
-        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="brewNote">Masz Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — w miejsce <code>orbit</code> wpisz <code>sift</code>, <code>lumen</code>, <code>period</code> albo <code>flurry</code>.</p>
+        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="brewNote">Masz Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — w miejsce <code>orbit</code> wpisz <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code> albo <code>ferry</code>.</p>
       </div>
 
       <div data-panel="win" hidden>
-        <p class="section-lead" style="margin:0 0 22px" data-i18n="winLead">Windows 10 i 11. Nova nie wymaga instalacji — to jeden plik Nova.exe. Nie jest podpisana certyfikatem, więc SmartScreen zapyta raz o potwierdzenie.</p>
+        <p class="section-lead" style="margin:0 0 22px" data-i18n="winLead">Windows 10 i 11. Nova i Ferry nie wymagają instalacji — to jeden plik .exe. Nie są podpisane certyfikatem, więc SmartScreen zapyta raz o potwierdzenie.</p>
         <div class="steps">
-          <div class="step"><h4 data-i18n="w1Title">Pobierz i rozpakuj</h4><p data-i18n="w1">Kliknij „Pobierz” przy Novie i rozpakuj plik .zip — w środku jest Nova.exe.</p></div>
+          <div class="step"><h4 data-i18n="w1Title">Pobierz i rozpakuj</h4><p data-i18n="w1">Kliknij „Pobierz” przy Novie i rozpakuj plik .zip — w środku jest Nova.exe. Ferry: „Pobierz · Windows” od razu daje plik .exe.</p></div>
           <div class="step"><h4 data-i18n="w2Title">Uruchom mimo to</h4><p data-i18n-html="w2">Przy pierwszym uruchomieniu kliknij <b>Więcej informacji → Uruchom mimo to</b>.</p></div>
           <div class="step"><h4 data-i18n="w3Title">Alt+Spacja</h4><p data-i18n-html="w3">Nova działa w tle (ikona w zasobniku). Prawy klik na ikonie → <b>Uruchamiaj z Windows</b>.</p></div>
         </div>
-        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="winNote">Masz zainstalowany .NET 9? W <a href="https://github.com/gaddlyfr/Nova/releases/latest">wydaniu</a> jest też mała wersja (<code>-net9.zip</code>, 0,8 MB).</p>
+        <p class="note" style="margin-top:18px;color:var(--muted);font-size:14px" data-i18n-html="winNote">Masz zainstalowany .NET 9? W <a href="https://github.com/gaddlyfr/Nova/releases/latest">wydaniu</a> Novy jest też mała wersja (<code>-net9.zip</code>, 0,8 MB). Ferry: przy pierwszym uruchomieniu Zapora Windows zapyta o dostęp — zaznacz <b>sieci prywatne</b>.</p>
       </div>
     </section>
 
@@ -493,6 +513,7 @@
             <tr><th><img src="img/flurry.png" alt="">Flurry</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nFlurry">Pogoda dla wpisanego miasta</td></tr>
             <tr><th><img src="img/orbit.png" alt="">Orbit</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nOrbit">Tylko wersje i paczki aplikacji</td></tr>
             <tr><th><img src="img/nova.png" alt="">Nova</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td class="note" data-i18n="nNova">Pliki lokalnie; historia schowka tylko w pamięci</td></tr>
+            <tr><th><img src="img/ferry.png" alt="">Ferry</th><td><span class="yes">✓</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="no">—</span></td><td class="note" data-i18n="nFerry">Pliki i schowek tylko w sieci lokalnej, szyfrowane</td></tr>
           </tbody>
         </table>
       </div>
@@ -515,6 +536,7 @@
         <details><summary data-i18n="q4">Jak zaktualizować aplikację?</summary><p data-i18n="a4">Nie musisz nic robić — każda aplikacja sama pobiera nową wersję w tle i uruchamia się ponownie na sekundę (można to wyłączyć w ustawieniach). Orbit pokazuje wszystkie aplikacje naraz i aktualizuje też te, które nie są uruchomione.</p></details>
         <details><summary data-i18n="q5">Czy Period jest oficjalną aplikacją Librusa?</summary><p data-i18n="a5">Nie, Period nie jest powiązany z Librusem. Loguje się tak jak przeglądarka, a hasło trzyma wyłącznie w Pęku kluczy macOS.</p></details>
         <details><summary data-i18n="q7">Czy Nova zapisuje mój schowek?</summary><p data-i18n="a7">Nie. Historia schowka jest tylko w pamięci i znika po zamknięciu Novy. Treści oznaczone przez menedżery haseł są pomijane, a całą funkcję można wyłączyć w ustawieniach.</p></details>
+        <details><summary data-i18n="q8">Czy Ferry wysyła moje pliki przez internet?</summary><p data-i18n="a8">Nie. Komputery łączą się bezpośrednio w Twojej sieci lokalnej, bez serwera i konta. Najpierw parujesz je kodem widocznym na obu ekranach, a potem wszystko jest szyfrowane.</p></details>
         <details><summary data-i18n="q6">Znalazłem błąd albo mam pomysł — gdzie pisać?</summary><p data-i18n="a6">W zakładce Issues repozytorium danej aplikacji na GitHubie.</p></details>
       </div>
     </section>
@@ -536,7 +558,7 @@
       navApps: 'Apps', navNova: 'Nova', navInstall: 'Install', navPrivacy: 'Privacy', navFaq: 'FAQ',
       eyebrow: 'Free · open source · MIT license',
       heroTitle: 'Apps for <span class="grad">Mac</span> and&nbsp;<span class="grad">Windows</span>',
-      heroLead: 'Disk cleanup, a live wallpaper, your Librus timetable, the weather on your screen, a launcher on Alt+Space and a hub that keeps them all updated. Native, lightweight, no ads, no telemetry.',
+      heroLead: 'Disk cleanup, a live wallpaper, your Librus timetable, the weather on your screen, a launcher on Alt+Space, files and clipboard between Mac and Windows, and a hub that keeps them all updated. Native, lightweight, no ads, no telemetry.',
       ctaApps: 'Pick an app', statApps: 'apps', statAds: 'ads or accounts', statTele: 'telemetry', statLang: 'in every app',
       appsKicker: 'Apps', appsTitle: 'Each does one thing — well', appsLead: '“Download” always gets the latest version straight from GitHub. After that, the apps update themselves.',
       fAll: 'All',
@@ -553,8 +575,11 @@
       flurry1: 'Snow outside — snow on your screen', flurry2: 'Rain, thunderstorms, fog; wind tilts the precipitation',
       flurry3: 'Autumn leaves and sunny light glints', flurry4: 'Forecast: “Expect snow in ~2 h”',
       orbitTag: 'All the apps in one place',
-      orbit1: 'Sift, Lumen, Period and Flurry in the menu bar', orbit2: 'Installs the missing ones in one click',
+      orbit1: 'Sift, Lumen, Period, Flurry and Ferry in the menu bar', orbit2: 'Installs the missing ones in one click',
       orbit3: 'Updates everything by itself, in the background', orbit4: 'Verifies the signature and version of every package',
+      ferryTag: 'Files and clipboard between Mac and Windows',
+      ferry1: 'Copy on one computer, paste on the other', ferry2: 'Files and folders: drag & drop, “Send to” or Finder Services',
+      ferry3: 'Directly over your home network — no cloud, no cable', ferry4: 'Pairing code, AES-256 encryption, file checksums',
       novaTag: 'Launcher on Alt+Space',
       nova1: 'Apps and files in a split second, typos welcome', nova2: 'Calculator and currency converter (NBP rates)',
       nova3: 'Clipboard history, emoji, units and reminders', nova4: 'Lock, sleep, shut down, Wi-Fi, Recycle Bin — no clicking',
@@ -570,16 +595,16 @@
       step2Title: 'Move to Applications', step2: 'Drag the app (.app) into your Applications folder.',
       step3Title: 'Open Anyway', step3: 'Open the app once, then in <b>System Settings → Privacy &amp; Security</b> click <b>“Open Anyway”</b>.',
       termLabel: 'Or with one Terminal command:', copy: 'Copy',
-      brewNote: 'Have Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — replace <code>orbit</code> with <code>sift</code>, <code>lumen</code>, <code>period</code> or <code>flurry</code>.',
-      winLead: 'Windows 10 and 11. No installer — it’s a single Nova.exe. It isn’t code-signed, so SmartScreen asks for confirmation once.',
-      w1Title: 'Download & unzip', w1: 'Click “Download” on Nova and unzip the file — Nova.exe is inside.',
+      brewNote: 'Have Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — replace <code>orbit</code> with <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code> or <code>ferry</code>.',
+      winLead: 'Windows 10 and 11. Nova and Ferry need no installer — each is a single .exe. They aren’t code-signed, so SmartScreen asks for confirmation once.',
+      w1Title: 'Download & unzip', w1: 'Click “Download” on Nova and unzip the file — Nova.exe is inside. Ferry: “Download · Windows” gives you the .exe directly.',
       w2Title: 'Run anyway', w2: 'The first time, click <b>More info → Run anyway</b>.',
       w3Title: 'Alt+Space', w3: 'Nova runs in the background (tray icon). Right-click the icon → <b>Start with Windows</b>.',
-      winNote: 'Already have .NET 9? The <a href="https://github.com/gaddlyfr/Nova/releases/latest">release</a> also has a small build (<code>-net9.zip</code>, 0.8 MB).',
+      winNote: 'Already have .NET 9? Nova’s <a href="https://github.com/gaddlyfr/Nova/releases/latest">release</a> also has a small build (<code>-net9.zip</code>, 0.8 MB). Ferry: on first launch Windows Firewall asks for access — tick <b>private networks</b>.',
       privacyKicker: 'Privacy', privacyTitle: 'You know exactly what they connect to',
       privacyLead: 'No accounts, ads or telemetry. Each app only connects to what it really needs — nothing else.',
       thUpd: 'updates', thNote: 'Notes',
-      nSift: 'Your files never leave your Mac', nLumen: 'Updates and the style gallery', nOrbit: 'App versions and packages only', nPeriod: 'Password only in the Keychain',
+      nSift: 'Your files never leave your Mac', nLumen: 'Updates and the style gallery', nOrbit: 'App versions and packages only', nFerry: 'Files and clipboard only over your local network, encrypted', nPeriod: 'Password only in the Keychain',
       nFlurry: 'Weather for the city you enter', nNova: 'Files searched locally; clipboard history only in memory',
       p1t: 'No accounts', p1: 'Nothing to sign up for (except Librus in Period).',
       p2t: 'No telemetry', p2: 'No analytics, tracking or background reports.',
@@ -591,6 +616,7 @@
       q4: 'How do I update?', a4: 'You don’t have to do anything — every app downloads the new version in the background and restarts for a second (you can turn this off in settings). Orbit shows all the apps at once and also updates the ones that aren’t running.',
       q5: 'Is Period an official Librus app?', a5: 'No, Period is not affiliated with Librus. It signs in like a browser does and keeps your password only in the macOS Keychain.',
       q7: 'Does Nova store my clipboard?', a7: 'No. Clipboard history lives only in memory and is gone when Nova closes. Content marked private by password managers is skipped, and the feature can be turned off in settings.',
+      q8: 'Does Ferry send my files over the internet?', a8: 'No. Computers connect directly on your local network, with no server or account. You pair them first with a code shown on both screens, and everything after that is encrypted.',
       q6: 'Found a bug or have an idea?', a6: 'Open an issue in the app’s GitHub repository.',
       footerData: 'Flurry weather data: Open-Meteo.com (CC BY 4.0). Nova exchange rates: NBP. Period is not affiliated with Librus.'
     };
@@ -623,12 +649,13 @@
 
     /* ---------- latest releases (GitHub API, with fallback) ---------- */
     const releases = {
-      Sift:   { v: '1.3.1', date: '2026-12-10', mb: 4.5 },
-      Lumen:  { v: '1.3.1', date: '2026-12-10', mb: 2.5 },
-      Period: { v: '1.4.1', date: '2026-12-10', mb: 2.5 },
-      Flurry: { v: '1.4.1', date: '2026-12-10', mb: 1.9 },
-      Orbit:  { v: '1.0.1', date: '2026-12-10', mb: 0.8 },
-      Nova:   { v: '1.1.0', date: '2026-12-09', mb: 65.3 }
+      Sift:   { v: '1.3.3', date: '2026-12-10', mb: 4.0 },
+      Lumen:  { v: '1.3.4', date: '2026-12-10', mb: 2.3 },
+      Period: { v: '1.4.3', date: '2026-12-10', mb: 2.3 },
+      Flurry: { v: '1.4.6', date: '2026-12-10', mb: 1.7 },
+      Orbit:  { v: '1.0.5', date: '2026-12-10', mb: 0.7 },
+      Nova:   { v: '1.1.0', date: '2026-12-09', mb: 65.3 },
+      Ferry:  { v: '1.0.0', date: '2026-12-10', mb: 1.2 }
     };
     function fmtDate(iso) {
       try { return new Date(iso).toLocaleDateString(lang === 'en' ? 'en-GB' : 'pl-PL', { day: 'numeric', month: 'short', year: 'numeric' }); }
@@ -643,6 +670,11 @@
         const dl = card.querySelector('[data-dl]');
         if (r.url) dl.href = r.url;
         dl.querySelector('[data-i18n="download"]').textContent = `${t('download')} ${r.v}`;
+        const win = card.querySelector('[data-dl-win]'); // Ferry: drugi przycisk z plikiem .exe
+        if (win) {
+          if (r.exe) win.href = r.exe;
+          win.querySelector('[data-i18n="download"]').textContent = `${t('download')} ${r.v}`;
+        }
       });
     }
     async function loadReleases() {
@@ -657,7 +689,8 @@
             const j = await res.json();
             const zips = (j.assets || []).filter(a => a.name.endsWith('.zip'));
             const zip = zips.find(a => !a.name.includes('-net9')) || zips[0]; // Nova: the build that needs nothing installed
-            cache[name] = { v: j.tag_name.replace(/^v/, ''), date: j.published_at, mb: zip ? zip.size / 1048576 : releases[name].mb, url: zip ? zip.browser_download_url : null };
+            const exe = (j.assets || []).find(a => a.name.endsWith('.exe'));
+            cache[name] = { v: j.tag_name.replace(/^v/, ''), date: j.published_at, mb: zip ? zip.size / 1048576 : releases[name].mb, url: zip ? zip.browser_download_url : null, exe: exe ? exe.browser_download_url : null };
           } catch (e) {}
         }));
         try { sessionStorage.setItem('rel', JSON.stringify(cache)); } catch (e) {}

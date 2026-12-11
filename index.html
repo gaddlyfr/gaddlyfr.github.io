@@ -650,7 +650,7 @@
     /* ---------- latest releases (GitHub API, with fallback) ---------- */
     const releases = {
       Sift:   { v: '1.3.4', date: '2026-12-11', mb: 3.5 },
-      Lumen:  { v: '1.3.5', date: '2026-12-11', mb: 2.2 },
+      Lumen:  { v: '1.4.0', date: '2026-12-11', mb: 2.5, url: 'https://github.com/gaddlyfr/Lumen/releases/download/v1.4.0/Lumen-1.4.0.zip' },
       Period: { v: '1.4.4', date: '2026-12-11', mb: 2.2 },
       Flurry: { v: '1.4.7', date: '2026-12-11', mb: 1.8 },
       Orbit:  { v: '1.0.6', date: '2026-12-11', mb: 0.8 },
@@ -679,7 +679,7 @@
     }
     async function loadReleases() {
       let cache = null;
-      try { cache = JSON.parse(sessionStorage.getItem('rel-v3') || 'null'); } catch (e) {}
+      try { cache = JSON.parse(sessionStorage.getItem('rel-v4') || 'null'); } catch (e) {}
       if (!cache) {
         cache = {};
         await Promise.all(Object.keys(releases).map(async name => {
@@ -707,7 +707,7 @@
             };
           } catch (e) {}
         }));
-        try { sessionStorage.setItem('rel-v3', JSON.stringify(cache)); } catch (e) {}
+        try { sessionStorage.setItem('rel-v4', JSON.stringify(cache)); } catch (e) {}
       }
       Object.assign(releases, cache);
       renderMeta();

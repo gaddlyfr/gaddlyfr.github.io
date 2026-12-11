@@ -655,7 +655,7 @@
       Flurry: { v: '1.4.7', date: '2026-12-11', mb: 1.8 },
       Orbit:  { v: '1.0.6', date: '2026-12-11', mb: 0.8 },
       Nova:   { v: '1.3.0', date: '2026-12-10', mb: 65.4, url: 'https://github.com/gaddlyfr/Nova/releases/download/v1.3.0/Nova-1.3.0-win-x64.zip' },
-      Ferry:  { v: '1.8.4', date: '2026-12-11', mb: 2.9 }
+      Ferry:  { v: '1.8.4', date: '2026-12-11', mb: 2.9, winV: '1.8.3', exe: 'https://github.com/gaddlyfr/Ferry/releases/download/v1.8.3/Ferry-1.8.3-Windows.exe' }
     };
     function fmtDate(iso) {
       try { return new Date(iso).toLocaleDateString(lang === 'en' ? 'en-GB' : 'pl-PL', { day: 'numeric', month: 'short', year: 'numeric' }); }
@@ -673,27 +673,41 @@
         const win = card.querySelector('[data-dl-win]'); // Ferry: drugi przycisk z plikiem .exe
         if (win) {
           if (r.exe) win.href = r.exe;
-          win.querySelector('[data-i18n="download"]').textContent = `${t('download')} ${r.v}`;
+          win.querySelector('[data-i18n="download"]').textContent = `${t('download')} ${r.winV || r.v}`;
         }
       });
     }
     async function loadReleases() {
       let cache = null;
-      try { cache = JSON.parse(sessionStorage.getItem('rel-v2') || 'null'); } catch (e) {}
+      try { cache = JSON.parse(sessionStorage.getItem('rel-v3') || 'null'); } catch (e) {}
       if (!cache) {
         cache = {};
         await Promise.all(Object.keys(releases).map(async name => {
           try {
-            const res = await fetch(`https://api.github.com/repos/gaddlyfr/${name}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } });
+            // Lista wydań (najnowsze pierwsze), nie releases/latest: wersje na macOS (.zip) i Windows (.exe)
+            // mogą się różnić — każdy system dostaje najnowsze wydanie, które ma jego plik.
+            const res = await fetch(`https://api.github.com/repos/gaddlyfr/${name}/releases?per_page=30`, { headers: { Accept: 'application/vnd.github+json' } });
             if (!res.ok) return;
-            const j = await res.json();
-            const zips = (j.assets || []).filter(a => a.name.endsWith('.zip'));
-            const zip = zips.find(a => !a.name.includes('-net9')) || zips[0]; // Nova: the build that needs nothing installed
-            const exe = (j.assets || []).find(a => a.name.endsWith('.exe'));
-            cache[name] = { v: j.tag_name.replace(/^v/, ''), date: j.published_at, mb: zip ? zip.size / 1048576 : releases[name].mb, url: zip ? zip.browser_download_url : null, exe: exe ? exe.browser_download_url : null };
+            const list = (await res.json()).filter(j => !j.draft && !j.prerelease);
+            const zipOf = j => {
+              const zips = (j.assets || []).filter(a => a.name.endsWith('.zip'));
+              return zips.find(a => !a.name.includes('-net9')) || zips[0]; // Nova: the build that needs nothing installed
+            };
+            const exeOf = j => (j.assets || []).find(a => a.name.endsWith('.exe'));
+            const zipRel = list.find(zipOf), exeRel = list.find(exeOf);
+            const main = zipRel || exeRel;
+            if (!main) return;
+            const zip = zipRel && zipOf(zipRel), exe = exeRel && exeOf(exeRel);
+            cache[name] = {
+              v: main.tag_name.replace(/^v/, ''), date: main.published_at,
+              mb: zip ? zip.size / 1048576 : releases[name].mb,
+              url: zip ? zip.browser_download_url : null,
+              exe: exe ? exe.browser_download_url : null,
+              winV: exeRel ? exeRel.tag_name.replace(/^v/, '') : null
+            };
           } catch (e) {}
         }));
-        try { sessionStorage.setItem('rel-v2', JSON.stringify(cache)); } catch (e) {}
+        try { sessionStorage.setItem('rel-v3', JSON.stringify(cache)); } catch (e) {}
       }
       Object.assign(releases, cache);
       renderMeta();

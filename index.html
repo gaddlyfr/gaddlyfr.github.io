@@ -361,7 +361,7 @@
           <ul>
             <li data-i18n="lumen1">13 stylów: od zorzy po czarną dziurę i synthwave</li>
             <li data-i18n="lumen2">Własne wideo lub GIF jako tapeta</li>
-            <li data-i18n="lumen3">Własne kolory i edytor shaderów z galerią</li>
+            <li data-i18n="lumen3">Osobne kolory tapety i interfejsu, edytor shaderów</li>
             <li data-i18n="lumen4">Wygaszacz ekranu instalowany jednym przyciskiem</li>
           </ul>
           <div class="get"><dl class="rel" data-meta></dl><div class="btns">
@@ -405,8 +405,8 @@
           <div><h3>Orbit</h3><p class="tag" data-i18n="orbitTag">Wszystkie aplikacje w jednym miejscu</p><div class="plat"><span>macOS 14+</span></div></div>
           <ul>
             <li data-i18n="orbit1">Sift, Lumen, Period, Flurry i Ferry w pasku menu</li>
-            <li data-i18n="orbit2">Instaluje brakujące jednym kliknięciem</li>
-            <li data-i18n="orbit3">Aktualizuje wszystko samo, w tle</li>
+            <li data-i18n="orbit2">Własny kolor dla każdej aplikacji lub jeden dla wszystkich</li>
+            <li data-i18n="orbit3">Instalacja jednym kliknięciem i aktualizacje w tle</li>
             <li data-i18n="orbit4">Sprawdza podpis i wersję każdej paczki</li>
           </ul>
           <div class="get"><dl class="rel" data-meta></dl><div class="btns">
@@ -594,7 +594,7 @@
       sift3: 'Processes, privacy, uninstaller and a menu bar icon', sift4: 'Everything goes to the Trash first, always with a summary',
       lumenTag: 'Live wallpaper & screen saver',
       lumen1: '13 styles: from aurora to a black hole and synthwave', lumen2: 'Your own video or GIF as the wallpaper',
-      lumen3: 'Custom colors and a shader editor with a gallery', lumen4: 'Screen saver installed with one click',
+      lumen3: 'Separate wallpaper and interface colors, plus a shader editor', lumen4: 'Screen saver installed with one click',
       periodTag: 'Librus timetable & substitutions',
       period1: 'Countdown to the bell in the menu bar', period2: 'Substitutions, canceled lessons and room changes',
       period3: 'Tests, messages and notes for your lessons', period4: 'Password stored only in the macOS Keychain',
@@ -602,8 +602,8 @@
       flurry1: 'Snow outside — snow on your screen', flurry2: 'Rain, thunderstorms, fog; wind tilts the precipitation',
       flurry3: 'Autumn leaves and sunny light glints', flurry4: 'Forecast: “Expect snow in ~2 h”',
       orbitTag: 'All the apps in one place',
-      orbit1: 'Sift, Lumen, Period, Flurry and Ferry in the menu bar', orbit2: 'Installs the missing ones in one click',
-      orbit3: 'Updates everything by itself, in the background', orbit4: 'Verifies the signature and version of every package',
+      orbit1: 'Sift, Lumen, Period, Flurry and Ferry in the menu bar', orbit2: 'Pick a color for each app or use one for all',
+      orbit3: 'One-click installs and background updates', orbit4: 'Verifies the signature and version of every package',
       ferryTag: 'Files and clipboard between Mac and Windows',
       ferry1: 'Copy on one computer, paste on the other', ferry2: 'Files and folders: drag & drop, “Send to” or Finder Services',
       ferry3: 'Directly over your home network — no cloud, no cable', ferry4: 'Pairing code, AES-256 encryption, file checksums',
@@ -676,13 +676,13 @@
 
     /* ---------- wersje (GitHub API, zapas w kodzie — aktualizować przy wydaniu) ---------- */
     const releases = {
-      Sift:   { v: '1.4.0', date: '2026-12-14', mb: 3.5, url: 'https://github.com/gaddlyfr/Sift/releases/download/v1.4.0/Sift-1.4.0.zip' },
-      Lumen:  { v: '1.5.0', date: '2026-12-14', mb: 2.6, url: 'https://github.com/gaddlyfr/Lumen/releases/download/v1.5.0/Lumen-1.5.0.zip' },
-      Period: { v: '1.5.0', date: '2026-12-14', mb: 2.3, url: 'https://github.com/gaddlyfr/Period/releases/download/v1.5.0/Period-1.5.0.zip' },
-      Flurry: { v: '1.5.0', date: '2026-12-14', mb: 1.9, url: 'https://github.com/gaddlyfr/Flurry/releases/download/v1.5.0/Flurry-1.5.0.zip' },
-      Orbit:  { v: '1.2.0', date: '2026-12-14', mb: 1.0, url: 'https://github.com/gaddlyfr/Orbit/releases/download/v1.2.0/Orbit-1.2.0.zip' },
+      Sift:   { v: '1.5.0', date: '2026-12-15', mb: 3.5, url: 'https://github.com/gaddlyfr/Sift/releases/download/v1.5.0/Sift-1.5.0.zip' },
+      Lumen:  { v: '1.6.0', date: '2026-12-15', mb: 2.7, url: 'https://github.com/gaddlyfr/Lumen/releases/download/v1.6.0/Lumen-1.6.0.zip' },
+      Period: { v: '1.6.0', date: '2026-12-15', mb: 2.3, url: 'https://github.com/gaddlyfr/Period/releases/download/v1.6.0/Period-1.6.0.zip' },
+      Flurry: { v: '1.6.0', date: '2026-12-15', mb: 1.9, url: 'https://github.com/gaddlyfr/Flurry/releases/download/v1.6.0/Flurry-1.6.0.zip' },
+      Orbit:  { v: '1.3.0', date: '2026-12-15', mb: 1.1, url: 'https://github.com/gaddlyfr/Orbit/releases/download/v1.3.0/Orbit-1.3.0.zip' },
       Nova:   { v: '1.3.0', date: '2026-12-10', mb: 65.4, url: 'https://github.com/gaddlyfr/Nova/releases/download/v1.3.0/Nova-1.3.0-win-x64.zip' },
-      Ferry:  { v: '2.1.1', date: '2026-12-14', mb: 3.0, winV: '2.0.0', exe: 'https://github.com/gaddlyfr/Ferry/releases/download/v2.0.0/Ferry-2.0.0-Windows.exe' }
+      Ferry:  { v: '2.2.0', date: '2026-12-15', mb: 3.0, winV: '2.0.0', exe: 'https://github.com/gaddlyfr/Ferry/releases/download/v2.0.0/Ferry-2.0.0-Windows.exe' }
     };
     let source = 'loading'; // loading | live | cache
     const icons = { Sift: 'sift', Lumen: 'lumen', Period: 'period', Flurry: 'flurry', Orbit: 'orbit', Nova: 'nova', Ferry: 'ferry' };
@@ -738,7 +738,7 @@
 
     async function loadReleases() {
       let cache = null;
-      try { cache = JSON.parse(sessionStorage.getItem('rel-v9') || 'null'); } catch (e) {}
+      try { cache = JSON.parse(sessionStorage.getItem('rel-v10') || 'null'); } catch (e) {}
       if (!cache) {
         cache = {};
         await Promise.all(Object.keys(releases).map(async name => {
@@ -766,7 +766,7 @@
             };
           } catch (e) {}
         }));
-        if (Object.keys(cache).length) try { sessionStorage.setItem('rel-v9', JSON.stringify(cache)); } catch (e) {}
+        if (Object.keys(cache).length) try { sessionStorage.setItem('rel-v10', JSON.stringify(cache)); } catch (e) {}
       }
       source = Object.keys(cache).length ? 'live' : 'cache';
       for (const [k, v] of Object.entries(cache)) releases[k] = { ...releases[k], ...Object.fromEntries(Object.entries(v).filter(([, val]) => val != null)) };

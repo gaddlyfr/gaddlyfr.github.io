@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aplikacje na Maca i Windowsa · gaddlyfr</title>
-  <meta name="description" content="Sift, Lumen, Period, Flurry i Orbit — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Ferry — pliki i schowek między Makiem a Windowsem. Bez reklam i telemetrii, otwarty kod.">
+  <meta name="description" content="Sift, Lumen, Period, Flurry, Orbit i Tally — darmowe aplikacje na macOS. Nova — launcher na Windowsa. Ferry — pliki i schowek między Makiem a Windowsem. Bez reklam i telemetrii, otwarty kod.">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <meta property="og:title" content="gaddlyfr — aplikacje na Maca i Windowsa">
-  <meta property="og:description" content="Sift, Lumen, Period, Flurry, Orbit, Nova i Ferry. Darmowe, bez reklam i telemetrii, otwarty kod.">
+  <meta property="og:description" content="Sift, Lumen, Period, Flurry, Orbit, Tally, Nova i Ferry. Darmowe, bez reklam i telemetrii, otwarty kod.">
   <meta property="og:image" content="https://gaddlyfr.github.io/img/hero.jpg">
   <link rel="icon" href="img/lumen.png">
   <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
@@ -415,6 +415,21 @@
           </div></div>
         </article>
 
+        <article class="app" id="app-Tally" data-os="mac" data-repo="Tally">
+          <img src="img/tally.png" alt="Ikona Tally">
+          <div><h3>Tally</h3><p class="tag" data-i18n="tallyTag">Statystyki Twojego kodu</p><div class="plat"><span>macOS 14+</span></div></div>
+          <ul>
+            <li data-i18n="tally1">Kalendarz aktywności z całego roku</li>
+            <li data-i18n="tally2">Godziny, dni tygodnia, języki i projekty</li>
+            <li data-i18n="tally3">Twój rok w kodzie: rekordy, serie i słowo roku</li>
+            <li data-i18n="tally4">Z lokalnych repozytoriów gita, nic nie wychodzi z Maca</li>
+          </ul>
+          <div class="get"><dl class="rel" data-meta></dl><div class="btns">
+            <a class="btn primary" data-dl href="https://github.com/gaddlyfr/Tally/releases/latest"><svg class="i"><use href="#i-dl"/></svg><span data-i18n="download">Pobierz</span><span class="v" data-ver></span></a>
+            <a class="src-link" href="https://github.com/gaddlyfr/Tally"><svg><use href="#i-gh"/></svg><span data-i18n="source">Kod na GitHubie</span></a>
+          </div></div>
+        </article>
+
         <article class="app" id="app-Nova" data-os="win" data-repo="Nova">
           <img src="img/nova.png" alt="Ikona Nova">
           <div><h3>Nova</h3><p class="tag" data-i18n="novaTag">Launcher pod Alt+Spacja</p><div class="plat"><span>Windows 10/11</span></div></div>
@@ -505,12 +520,12 @@
           <div class="term-bar">
             <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <span data-i18n="termLabel">Albo jednym poleceniem w Terminalu:</span>
-            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option><option>Orbit</option><option>Ferry</option></select>
+            <select id="appPick" aria-label="Aplikacja"><option>Sift</option><option selected>Lumen</option><option>Period</option><option>Flurry</option><option>Orbit</option><option>Tally</option><option>Ferry</option></select>
             <button type="button" class="btn ghost sm" id="copyCmd"><svg class="i"><use href="#i-copy"/></svg><span data-i18n="copy">Kopiuj</span></button>
           </div>
           <pre><span class="p">$ </span><span id="cmd">xattr -dr com.apple.quarantine /Applications/Lumen.app</span></pre>
         </div>
-        <p class="note" data-i18n-html="brewNote">Masz Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — w miejsce <code>orbit</code> wpisz <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code> albo <code>ferry</code>.</p>
+        <p class="note" data-i18n-html="brewNote">Masz Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — w miejsce <code>orbit</code> wpisz <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code>, <code>tally</code> albo <code>ferry</code>.</p>
       </div>
 
       <div data-panel="win" role="tabpanel" hidden>
@@ -541,6 +556,7 @@
             <tr><th><img src="img/period.png" alt="">Period</th><td>1</td><td>1</td><td>0</td><td>0</td><td class="note" data-i18n="nPeriod">Hasło tylko w Pęku kluczy</td></tr>
             <tr><th><img src="img/flurry.png" alt="">Flurry</th><td>1</td><td>0</td><td>1</td><td>0</td><td class="note" data-i18n="nFlurry">Pogoda dla wpisanego miasta</td></tr>
             <tr><th><img src="img/orbit.png" alt="">Orbit</th><td>1</td><td>0</td><td>0</td><td>0</td><td class="note" data-i18n="nOrbit">Tylko wersje i paczki aplikacji</td></tr>
+            <tr><th><img src="img/tally.png" alt="">Tally</th><td>1</td><td>0</td><td>0</td><td>0</td><td class="note" data-i18n="nTally">Historia gita czytana tylko lokalnie</td></tr>
             <tr><th><img src="img/nova.png" alt="">Nova</th><td>1</td><td>0</td><td>0</td><td>1</td><td class="note" data-i18n="nNova">Pliki lokalnie; historia schowka tylko w pamięci</td></tr>
             <tr><th><img src="img/ferry.png" alt="">Ferry</th><td>1</td><td>0</td><td>0</td><td>0</td><td class="note" data-i18n="nFerry">Pliki i schowek tylko w sieci lokalnej, szyfrowane</td></tr>
           </tbody>
@@ -601,6 +617,9 @@
       flurryTag: 'Your city’s weather on your screen',
       flurry1: 'Snow outside — snow on your screen', flurry2: 'Rain, thunderstorms, fog; wind tilts the precipitation',
       flurry3: 'Autumn leaves and sunny light glints', flurry4: 'Forecast: “Expect snow in ~2 h”',
+      tallyTag: 'Stats for your code',
+      tally1: 'Activity calendar for the whole year', tally2: 'Hours, weekdays, languages and projects',
+      tally3: 'Your year in code: records, streaks and word of the year', tally4: 'From local git repositories, nothing leaves your Mac',
       orbitTag: 'All the apps in one place',
       orbit1: 'Sift, Lumen, Period, Flurry and Ferry in the menu bar', orbit2: 'Pick a color for each app or use one for all',
       orbit3: 'One-click installs and background updates', orbit4: 'Verifies the signature and version of every package',
@@ -620,7 +639,7 @@
       step2Title: 'Move to Applications', step2: 'Drag the app (.app) into your Applications folder.',
       step3Title: 'Open Anyway', step3: 'Open the app once, then in <b>System Settings → Privacy &amp; Security</b> click <b>“Open Anyway”</b>.',
       termLabel: 'Or with one Terminal command:', copy: 'Copy',
-      brewNote: 'Have Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — replace <code>orbit</code> with <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code> or <code>ferry</code>.',
+      brewNote: 'Have Homebrew? <code>brew tap gaddlyfr/tap &amp;&amp; brew trust gaddlyfr/tap &amp;&amp; brew install --cask gaddlyfr/tap/orbit</code> — replace <code>orbit</code> with <code>sift</code>, <code>lumen</code>, <code>period</code>, <code>flurry</code>, <code>tally</code> or <code>ferry</code>.',
       winLead: 'Windows 10 and 11. Nova and Ferry need no installer — each is a single .exe. They aren’t code-signed, so SmartScreen asks for confirmation once.',
       w1Title: 'Download & unzip', w1: 'Click “Download” on Nova and unzip the file — Nova.exe is inside. Ferry: the “Windows” button gives you the .exe directly.',
       w2Title: 'Run anyway', w2: 'The first time, click <b>More info → Run anyway</b>.',
@@ -629,7 +648,7 @@
       privacyTitle: 'You know exactly what they connect to',
       privacyLead: 'No accounts, ads or telemetry. Each app only connects to what it really needs — nothing else.',
       thUpd: 'updates', thPlan: 'timetable', thWeather: 'weather', thRates: 'exchange rates', thNote: 'Notes',
-      nSift: 'Your files never leave your Mac', nLumen: 'Updates and the style gallery', nOrbit: 'App versions and packages only', nFerry: 'Files and clipboard only over your local network, encrypted', nPeriod: 'Password only in the Keychain',
+      nSift: 'Your files never leave your Mac', nLumen: 'Updates and the style gallery', nOrbit: 'App versions and packages only', nTally: 'Git history read locally only', nFerry: 'Files and clipboard only over your local network, encrypted', nPeriod: 'Password only in the Keychain',
       nFlurry: 'Weather for the city you enter', nNova: 'Files searched locally; clipboard history only in memory',
       p1t: 'No accounts', p1: 'Nothing to sign up for (except Librus in Period).',
       p2t: 'No telemetry', p2: 'No analytics, tracking or background reports. This page doesn’t track you either.',
@@ -681,11 +700,12 @@
       Period: { v: '1.6.0', date: '2026-12-15', mb: 2.3, url: 'https://github.com/gaddlyfr/Period/releases/download/v1.6.0/Period-1.6.0.zip' },
       Flurry: { v: '1.6.0', date: '2026-12-15', mb: 1.9, url: 'https://github.com/gaddlyfr/Flurry/releases/download/v1.6.0/Flurry-1.6.0.zip' },
       Orbit:  { v: '1.3.0', date: '2026-12-15', mb: 1.1, url: 'https://github.com/gaddlyfr/Orbit/releases/download/v1.3.0/Orbit-1.3.0.zip' },
+      Tally:  { v: '1.0.0', date: '2026-12-16', mb: 1.1, url: 'https://github.com/gaddlyfr/Tally/releases/download/v1.0.0/Tally-1.0.0.zip' },
       Nova:   { v: '1.3.0', date: '2026-12-10', mb: 65.4, url: 'https://github.com/gaddlyfr/Nova/releases/download/v1.3.0/Nova-1.3.0-win-x64.zip' },
       Ferry:  { v: '2.3.0', date: '2026-12-15', mb: 3.3, winV: '2.0.0', exe: 'https://github.com/gaddlyfr/Ferry/releases/download/v2.0.0/Ferry-2.0.0-Windows.exe' }
     };
     let source = 'loading'; // loading | live | cache
-    const icons = { Sift: 'sift', Lumen: 'lumen', Period: 'period', Flurry: 'flurry', Orbit: 'orbit', Nova: 'nova', Ferry: 'ferry' };
+    const icons = { Sift: 'sift', Lumen: 'lumen', Period: 'period', Flurry: 'flurry', Orbit: 'orbit', Tally: 'tally', Nova: 'nova', Ferry: 'ferry' };
     const osOf = name => ({ Nova: 'Windows', Ferry: x('both') })[name] || 'macOS';
     const loc = () => lang === 'en' ? 'en-GB' : 'pl-PL';
     function fmtDate(iso) {
@@ -738,7 +758,7 @@
 
     async function loadReleases() {
       let cache = null;
-      try { cache = JSON.parse(sessionStorage.getItem('rel-v11') || 'null'); } catch (e) {}
+      try { cache = JSON.parse(sessionStorage.getItem('rel-v12') || 'null'); } catch (e) {}
       if (!cache) {
         cache = {};
         await Promise.all(Object.keys(releases).map(async name => {
@@ -766,7 +786,7 @@
             };
           } catch (e) {}
         }));
-        if (Object.keys(cache).length) try { sessionStorage.setItem('rel-v11', JSON.stringify(cache)); } catch (e) {}
+        if (Object.keys(cache).length) try { sessionStorage.setItem('rel-v12', JSON.stringify(cache)); } catch (e) {}
       }
       source = Object.keys(cache).length ? 'live' : 'cache';
       for (const [k, v] of Object.entries(cache)) releases[k] = { ...releases[k], ...Object.fromEntries(Object.entries(v).filter(([, val]) => val != null)) };
